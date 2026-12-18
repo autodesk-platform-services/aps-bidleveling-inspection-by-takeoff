@@ -22,7 +22,18 @@
   },
   "overrides": {
     "request": {
-      "form-data": "^2.5.4"
+      "form-data": "^2.5.4",
+      "qs": "^6.16.3"
+    },
+    "engine.io": {
+      "cookie": "^0.7.2",
+      "debug": "^4.3.4"
+    },
+    "socket.io": {
+      "debug": "^4.3.4"
+    },
+    "socket.io-parser": {
+      "debug": "^4.3.4"
     }
   }
 }
